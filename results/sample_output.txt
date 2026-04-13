@@ -1,0 +1,14 @@
+Running benchmark for size: 10000
+Non-Optimized (Dictionary) Time: 0.015231 seconds
+Optimized (NumPy Array) Time: 0.008102 seconds
+Performance Improvement: 46.80%
+
+Running benchmark for size: 50000
+Non-Optimized (Dictionary) Time: 0.081920 seconds
+Optimized (NumPy Array) Time: 0.034210 seconds
+Performance Improvement: 58.25%
+
+Running benchmark for size: 100000
+Non-Optimized (Dictionary) Time: 0.160112 seconds
+Optimized (NumPy Array) Time: 0.069875 seconds
+Performance Improvement: 56.36%
